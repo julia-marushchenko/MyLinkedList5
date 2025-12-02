@@ -1,5 +1,5 @@
 /**
- *  Java program to to add, remove, print to console elements of LinkedList
+ *  Java program to add, remove, and print to console elements of LinkedList
  */
 
 package com.mylists;
